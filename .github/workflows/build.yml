@@ -11,10 +11,13 @@ jobs:
             - name: Setup Gradle
               uses: GeyserMC/actions/setup-gradle-composite@master
               with:
-                  setup-java_java-version: 21
+                  setup-java_java-version: 25
 
             - name: Build MCPL
               run: ./gradlew :protocol:build
+
+            - name: Run gametests
+              run: ./gradlew :gametest:runGameTest
 
             - name: Publish to Maven Repository
               if: ${{ success() && github.repository == 'GeyserMC/MCProtocolLib' && (github.ref_name == 'master' || startsWith(github.ref_name, 'feature/')) }}
