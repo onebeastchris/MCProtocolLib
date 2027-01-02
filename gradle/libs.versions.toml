@@ -20,10 +20,10 @@ lombok-version = "1.18.42"
 lombok-plugin = "9.5.0"
 
 # gametest
-loom = "1.17.19"
-minecraft = "26.3"
-fabric-loader = "0.19.5"
-fabric-api = "0.160.6+26.3"
+loom = "1.20.2"
+minecraft = "26.4.1"
+fabric-loader = "0.20.1"
+fabric-api = "0.170.1+26.4.1"
 
 [libraries]
 jspecify = { module = "org.jspecify:jspecify", version.ref = "jspecify" }
